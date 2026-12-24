@@ -1,0 +1,422 @@
+[
+  {
+    "id": "a3f5c89e-8f21-4a50-95ec-2d97f97d80d1",
+    "name": "Apple",
+    "symbol": "AAPL",
+    "company": "Apple Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/apple.com",
+    "priceInUSD": 255.27,
+    "24hChangeInPercentage": 0.84
+  },
+  {
+    "id": "b4e6d90f-9a32-4b61-a6fd-3ea8a08e91e2",
+    "name": "Microsoft",
+    "symbol": "MSFT",
+    "company": "Microsoft Corporation",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/microsoft.com",
+    "priceInUSD": 448.99,
+    "24hChangeInPercentage": -0.32
+  },
+  {
+    "id": "c5f7ea10-ab43-4c72-b70e-4fb9b19fa2f3",
+    "name": "Toyota",
+    "symbol": "TM",
+    "company": "Toyota Motor Corporation",
+    "nationality": "Japan",
+    "iconUrl": "https://logo.clearbit.com/toyota.com",
+    "priceInUSD": 193.42,
+    "24hChangeInPercentage": 1.16
+  },
+  {
+    "id": "d608fb21-bc54-4d83-c81f-50cac2a0b304",
+    "name": "Samsung Electronics",
+    "symbol": "005930.KS",
+    "company": "Samsung Electronics Co., Ltd.",
+    "nationality": "South Korea",
+    "iconUrl": "https://logo.clearbit.com/samsung.com",
+    "priceInUSD": 52.18,
+    "24hChangeInPercentage": -1.07
+  },
+  {
+    "id": "e7190c32-cd65-4e94-d920-61dbd3b1c415",
+    "name": "NVIDIA",
+    "symbol": "NVDA",
+    "company": "NVIDIA Corporation",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/nvidia.com",
+    "priceInUSD": 145.89,
+    "24hChangeInPercentage": 2.41
+  },
+  {
+    "id": "f82a1d43-de76-4fa5-ea31-72ec4c2cd526",
+    "name": "Amazon",
+    "symbol": "AMZN",
+    "company": "Amazon.com, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/amazon.com",
+    "priceInUSD": 220.66,
+    "24hChangeInPercentage": 0.53
+  },
+  {
+    "id": "083b2e54-ef87-40b6-9b42-83fd5d3de637",
+    "name": "Alphabet",
+    "symbol": "GOOGL",
+    "company": "Alphabet Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/abc.xyz",
+    "priceInUSD": 191.34,
+    "24hChangeInPercentage": -0.18
+  },
+  {
+    "id": "194c3f65-f098-41c7-ac53-940e6e4ef748",
+    "name": "Meta Platforms",
+    "symbol": "META",
+    "company": "Meta Platforms, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/meta.com",
+    "priceInUSD": 585.25,
+    "24hChangeInPercentage": 1.32
+  },
+  {
+    "id": "2a5d4076-01a9-42d8-bd64-a51f7f5f0859",
+    "name": "Tesla",
+    "symbol": "TSLA",
+    "company": "Tesla, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/tesla.com",
+    "priceInUSD": 352.56,
+    "24hChangeInPercentage": -2.08
+  },
+  {
+    "id": "3b6e5187-12ba-43e9-ce75-b6208060196a",
+    "name": "Berkshire Hathaway",
+    "symbol": "BRK.B",
+    "company": "Berkshire Hathaway Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/berkshirehathaway.com",
+    "priceInUSD": 475.12,
+    "24hChangeInPercentage": 0.27
+  },
+  {
+    "id": "4c7f6298-23cb-44fa-df86-c73191712a7b",
+    "name": "JPMorgan Chase",
+    "symbol": "JPM",
+    "company": "JPMorgan Chase & Co.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/jpmorganchase.com",
+    "priceInUSD": 239.84,
+    "24hChangeInPercentage": 0.76
+  },
+  {
+    "id": "5d8073a9-34dc-450b-e097-d842a2823b8c",
+    "name": "Visa",
+    "symbol": "V",
+    "company": "Visa Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/visa.com",
+    "priceInUSD": 319.17,
+    "24hChangeInPercentage": 0.44
+  },
+  {
+    "id": "6e9184ba-45ed-461c-f1a8-e953b3934c9d",
+    "name": "ASML",
+    "symbol": "ASML",
+    "company": "ASML Holding N.V.",
+    "nationality": "Netherlands",
+    "iconUrl": "https://logo.clearbit.com/asml.com",
+    "priceInUSD": 718.63,
+    "24hChangeInPercentage": 1.09
+  },
+  {
+    "id": "7fa295cb-56fe-472d-82b9-fa64c4a45dae",
+    "name": "TSMC",
+    "symbol": "TSM",
+    "company": "Taiwan Semiconductor Manufacturing Company",
+    "nationality": "Taiwan",
+    "iconUrl": "https://logo.clearbit.com/tsmc.com",
+    "priceInUSD": 201.47,
+    "24hChangeInPercentage": 1.87
+  },
+  {
+    "id": "80b3a6dc-670f-483e-93ca-0b75d5b56ebf",
+    "name": "Nestlé",
+    "symbol": "NSRGY",
+    "company": "Nestlé S.A.",
+    "nationality": "Switzerland",
+    "iconUrl": "https://logo.clearbit.com/nestle.com",
+    "priceInUSD": 92.14,
+    "24hChangeInPercentage": -0.21
+  },
+  {
+    "id": "91c4b7ed-7810-494f-a4db-1c86e6c67fc0",
+    "name": "Shell",
+    "symbol": "SHEL",
+    "company": "Shell plc",
+    "nationality": "United Kingdom",
+    "iconUrl": "https://logo.clearbit.com/shell.com",
+    "priceInUSD": 66.83,
+    "24hChangeInPercentage": 0.68
+  },
+  {
+    "id": "a2d5c8fe-8921-4a50-b5ec-2d97f7d80d11",
+    "name": "LVMH",
+    "symbol": "MC.PA",
+    "company": "LVMH Moët Hennessy Louis Vuitton",
+    "nationality": "France",
+    "iconUrl": "https://logo.clearbit.com/lvmh.com",
+    "priceInUSD": 702.38,
+    "24hChangeInPercentage": -0.64
+  },
+  {
+    "id": "b3e6d90f-9a32-4b61-a6fd-3ea8a08e91e3",
+    "name": "Sony Group",
+    "symbol": "SONY",
+    "company": "Sony Group Corporation",
+    "nationality": "Japan",
+    "iconUrl": "https://logo.clearbit.com/sony.com",
+    "priceInUSD": 22.91,
+    "24hChangeInPercentage": 0.35
+  },
+  {
+    "id": "c4f7ea10-ab43-4c72-b70e-4fb9b19fa2f4",
+    "name": "Coca-Cola",
+    "symbol": "KO",
+    "company": "The Coca-Cola Company",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/coca-colacompany.com",
+    "priceInUSD": 62.75,
+    "24hChangeInPercentage": -0.12
+  },
+  {
+    "id": "d508fb21-bc54-4d83-c81f-50cac2a0b305",
+    "name": "McDonald's",
+    "symbol": "MCD",
+    "company": "McDonald's Corporation",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/mcdonalds.com",
+    "priceInUSD": 296.41,
+    "24hChangeInPercentage": 0.31
+  },
+  {
+    "id": "e6190c32-cd65-4e94-d920-61dbd3b1c416",
+    "name": "Unilever",
+    "symbol": "UL",
+    "company": "Unilever PLC",
+    "nationality": "United Kingdom",
+    "iconUrl": "https://logo.clearbit.com/unilever.com",
+    "priceInUSD": 58.29,
+    "24hChangeInPercentage": 0.19
+  },
+  {
+    "id": "f72a1d43-de76-4fa5-ea31-72ec4c2cd527",
+    "name": "Tencent",
+    "symbol": "TCEHY",
+    "company": "Tencent Holdings Limited",
+    "nationality": "China",
+    "iconUrl": "https://logo.clearbit.com/tencent.com",
+    "priceInUSD": 54.68,
+    "24hChangeInPercentage": 1.53
+  },
+  {
+    "id": "08ab2e54-ef87-40b6-9b42-83fd5d3de638",
+    "name": "Walmart",
+    "symbol": "WMT",
+    "company": "Walmart Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/walmart.com",
+    "priceInUSD": 91.72,
+    "24hChangeInPercentage": 0.38
+  },
+  {
+    "id": "19bc3f65-f098-41c7-ac53-940e6e4ef749",
+    "name": "Johnson & Johnson",
+    "symbol": "JNJ",
+    "company": "Johnson & Johnson",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/jnj.com",
+    "priceInUSD": 147.58,
+    "24hChangeInPercentage": -0.26
+  },
+  {
+    "id": "2acd4076-01a9-42d8-bd64-a51f7f5f0860",
+    "name": "Procter & Gamble",
+    "symbol": "PG",
+    "company": "The Procter & Gamble Company",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/pg.com",
+    "priceInUSD": 168.35,
+    "24hChangeInPercentage": 0.22
+  },
+  {
+    "id": "3bde5187-12ba-43e9-ce75-b6208060196b",
+    "name": "Exxon Mobil",
+    "symbol": "XOM",
+    "company": "Exxon Mobil Corporation",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/exxonmobil.com",
+    "priceInUSD": 108.46,
+    "24hChangeInPercentage": 0.91
+  },
+  {
+    "id": "4cef6298-23cb-44fa-df86-c73191712a7c",
+    "name": "Adobe",
+    "symbol": "ADBE",
+    "company": "Adobe Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/adobe.com",
+    "priceInUSD": 438.21,
+    "24hChangeInPercentage": -1.14
+  },
+  {
+    "id": "5d9073a9-34dc-450b-e097-d842a2823b8d",
+    "name": "Salesforce",
+    "symbol": "CRM",
+    "company": "Salesforce, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/salesforce.com",
+    "priceInUSD": 326.84,
+    "24hChangeInPercentage": 0.63
+  },
+  {
+    "id": "6ea184ba-45ed-461c-f1a8-e953b3934c9e",
+    "name": "Oracle",
+    "symbol": "ORCL",
+    "company": "Oracle Corporation",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/oracle.com",
+    "priceInUSD": 167.52,
+    "24hChangeInPercentage": 1.25
+  },
+  {
+    "id": "7fb295cb-56fe-472d-82b9-fa64c4a45daf",
+    "name": "Cisco Systems",
+    "symbol": "CSCO",
+    "company": "Cisco Systems, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/cisco.com",
+    "priceInUSD": 59.16,
+    "24hChangeInPercentage": -0.43
+  },
+  {
+    "id": "80c3a6dc-670f-483e-93ca-0b75d5b56ec0",
+    "name": "Intel",
+    "symbol": "INTC",
+    "company": "Intel Corporation",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/intel.com",
+    "priceInUSD": 21.44,
+    "24hChangeInPercentage": 1.72
+  },
+  {
+    "id": "91d4b7ed-7810-494f-a4db-1c86e6c67fc1",
+    "name": "PayPal",
+    "symbol": "PYPL",
+    "company": "PayPal Holdings, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/paypal.com",
+    "priceInUSD": 84.19,
+    "24hChangeInPercentage": -0.57
+  },
+  {
+    "id": "a2e5c8fe-8921-4a50-b5ec-2d97f7d80d12",
+    "name": "Netflix",
+    "symbol": "NFLX",
+    "company": "Netflix, Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/netflix.com",
+    "priceInUSD": 901.63,
+    "24hChangeInPercentage": 1.48
+  },
+  {
+    "id": "b3f6d90f-9a32-4b61-a6fd-3ea8a08e91e4",
+    "name": "Walt Disney",
+    "symbol": "DIS",
+    "company": "The Walt Disney Company",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/thewaltdisneycompany.com",
+    "priceInUSD": 112.73,
+    "24hChangeInPercentage": 0.14
+  },
+  {
+    "id": "c407ea10-ab43-4c72-b70e-4fb9b19fa2f5",
+    "name": "AbbVie",
+    "symbol": "ABBV",
+    "company": "AbbVie Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/abbvie.com",
+    "priceInUSD": 176.08,
+    "24hChangeInPercentage": -0.31
+  },
+  {
+    "id": "d518fb21-bc54-4d83-c81f-50cac2a0b306",
+    "name": "Merck",
+    "symbol": "MRK",
+    "company": "Merck & Co., Inc.",
+    "nationality": "United States",
+    "iconUrl": "https://logo.clearbit.com/merck.com",
+    "priceInUSD": 98.47,
+    "24hChangeInPercentage": 0.56
+  },
+  {
+    "id": "e6290c32-cd65-4e94-d920-61dbd3b1c417",
+    "name": "Novo Nordisk",
+    "symbol": "NVO",
+    "company": "Novo Nordisk A/S",
+    "nationality": "Denmark",
+    "iconUrl": "https://logo.clearbit.com/novonordisk.com",
+    "priceInUSD": 86.92,
+    "24hChangeInPercentage": -1.35
+  },
+  {
+    "id": "f73b1d43-de76-4fa5-ea31-72ec4c2cd528",
+    "name": "BHP Group",
+    "symbol": "BHP",
+    "company": "BHP Group Limited",
+    "nationality": "Australia",
+    "iconUrl": "https://logo.clearbit.com/bhp.com",
+    "priceInUSD": 49.68,
+    "24hChangeInPercentage": 0.47
+  },
+  {
+    "id": "084c2e54-ef87-40b6-9b42-83fd5d3de639",
+    "name": "Rio Tinto",
+    "symbol": "RIO",
+    "company": "Rio Tinto Group",
+    "nationality": "United Kingdom",
+    "iconUrl": "https://logo.clearbit.com/riotinto.com",
+    "priceInUSD": 59.83,
+    "24hChangeInPercentage": -0.22
+  },
+  {
+    "id": "195d3f65-f098-41c7-ac53-940e6e4ef750",
+    "name": "Banco Santander",
+    "symbol": "SAN",
+    "company": "Banco Santander, S.A.",
+    "nationality": "Spain",
+    "iconUrl": "https://logo.clearbit.com/santander.com",
+    "priceInUSD": 5.12,
+    "24hChangeInPercentage": 0.88
+  },
+  {
+    "id": "2a6e4076-01a9-42d8-bd64-a51f7f5f0861",
+    "name": "L'Oréal",
+    "symbol": "OR.PA",
+    "company": "L'Oréal S.A.",
+    "nationality": "France",
+    "iconUrl": "https://logo.clearbit.com/loreal.com",
+    "priceInUSD": 349.76,
+    "24hChangeInPercentage": 0.29
+  },
+  {
+    "id": "3b7f5187-12ba-43e9-ce75-b6208060196c",
+    "name": "AstraZeneca",
+    "symbol": "AZN",
+    "company": "AstraZeneca PLC",
+    "nationality": "United Kingdom",
+    "iconUrl": "https://logo.clearbit.com/astrazeneca.com",
+    "priceInUSD": 76.35,
+    "24hChangeInPercentage": 0.71
+  }
+]
